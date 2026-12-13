@@ -11,7 +11,7 @@ from PySide6.QtWidgets import (
 
 from PySide6.QtPrintSupport import QPrintDialog
 
-from Impresion.gestor_impresoras import (
+from impresion.gestor_impresoras import (
     GestorImpresoras
 )
 

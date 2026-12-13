@@ -1,8 +1,8 @@
-from Cotizacion.calculadora_precios import (
+from cotizacion.calculadora_precios import (
     CalculadoraPrecios
 )
 
-from Interfaz.ventana_cotizacion import (
+from interfaz.ventana_cotizacion import (
     VentanaCotizacion
 )
 
@@ -25,7 +25,7 @@ from PySide6.QtPrintSupport import (
     QAbstractPrintDialog
 )
 
-from Impresion.gestor_impresoras import (
+from impresion.gestor_impresoras import (
     GestorImpresoras
 )
 

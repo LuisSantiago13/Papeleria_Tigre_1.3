@@ -1,14 +1,14 @@
 from tkinter import Tk, filedialog
 
-from Procesamiento.gestor_documentos import (
+from procesamiento.gestor_documentos import (
     GestorDocumentos
 )
 
-from Procesamiento.analizador_pdf import (
+from procesamiento.analizador_pdf import (
     AnalizadorPDF
 )
 
-from Cotizacion.descuentos import (
+from cotizacion.descuentos import (
     GestorDescuentos
 )
 

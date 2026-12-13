@@ -1,7 +1,7 @@
 import sys
 
 from PySide6.QtWidgets import QApplication
-from Interfaz.ventana_principal import VentanaPrincipal
+from interfaz.ventana_principal import VentanaPrincipal
 
 
 def main():

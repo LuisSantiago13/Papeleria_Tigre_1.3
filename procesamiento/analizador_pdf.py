@@ -1,9 +1,9 @@
-import fitz
+import pymupdf as fitz
 import numpy as np
 
 from PIL import Image
 
-from Procesamiento.analizador_cobertura import (
+from procesamiento.analizador_cobertura import (
     AnalizadorCobertura
 )
 

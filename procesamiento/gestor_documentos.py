@@ -3,9 +3,9 @@ import uuid
 
 from pathlib import Path
 
-import fitz
+import pymupdf as fitz
 
-from Procesamiento.conversor_office import (
+from procesamiento.conversor_office import (
     ConversorOffice
 )
 

@@ -1,4 +1,4 @@
-from Interfaz.ventana_documentos import (
+from interfaz.ventana_documentos import (
     VentanaDocumentos
 )
 from PySide6.QtWidgets import (
@@ -20,8 +20,8 @@ from PySide6.QtWidgets import (
 from PySide6.QtCore import Qt, QSize
 from PySide6.QtGui import QImage, QPixmap, QIcon
 
-from Procesamiento.imagenes import GestorImagenes
-from Interfaz.ventana_distribucion import (
+from procesamiento.imagenes import GestorImagenes
+from interfaz.ventana_distribucion import (
     VentanaDistribucion
 )
 

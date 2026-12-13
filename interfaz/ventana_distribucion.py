@@ -1,6 +1,6 @@
 from dataclasses import replace
 
-from Interfaz.ventana_impresion import (
+from interfaz.ventana_impresion import (
     VentanaImpresion
 )
 
@@ -11,7 +11,7 @@ from PySide6.QtWidgets import (
     QInputDialog
 )
 
-from Interfaz.editor_imagen import ImagenEditable
+from interfaz.editor_imagen import ImagenEditable
 
 from PySide6.QtWidgets import (
     QDialog,
@@ -46,12 +46,12 @@ from PySide6.QtGui import (
     QPainter
 )
 
-from Procesamiento.distribucion import (
+from procesamiento.distribucion import (
     GestorDistribucion,
     TAMANOS_PAPEL
 )
 
-from Procesamiento.generador_pdf import (
+from procesamiento.generador_pdf import (
     GeneradorPDF
 )
 

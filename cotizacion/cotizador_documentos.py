@@ -1,8 +1,8 @@
 import math
 
-from Cotizacion.gestor_costos import GestorCostos
-from Cotizacion.descuentos import GestorDescuentos
-from Procesamiento.analizador_pdf import AnalizadorPDF
+from cotizacion.gestor_costos import GestorCostos
+from cotizacion.descuentos import GestorDescuentos
+from procesamiento.analizador_pdf import AnalizadorPDF
 
 
 class CotizadorDocumentos:

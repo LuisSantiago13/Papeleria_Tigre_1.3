@@ -1,10 +1,10 @@
 import math
 
-from Procesamiento.analizador_cobertura import (
+from procesamiento.analizador_cobertura import (
     AnalizadorCobertura
 )
 
-from Cotizacion.gestor_costos import (
+from cotizacion.gestor_costos import (
     GestorCostos
 )
 
